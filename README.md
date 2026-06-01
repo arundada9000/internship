@@ -1,4 +1,4 @@
-# BSc CSIT 8th Semester Internship Report Repository
+﻿# BSc CSIT 8th Semester Internship Report Repository
 
 ## Overview
 
@@ -102,3 +102,8 @@ Contributions, suggestions, and improvements are welcome. Feel free to fork the 
 This project is open for educational use. For reuse or redistribution, please provide proper credit to the author.
 
 ---
+---
+
+## License
+
+This project is for educational and personal learning purposes only. Commercial use, public deployment, or any revenue-generating use requires explicit written permission from the author. See [LICENSE](LICENSE) for details.
