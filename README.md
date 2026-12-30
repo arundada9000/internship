@@ -13,7 +13,7 @@ It is designed to serve as a comprehensive guide for students who are preparing 
 - **Name:** Arun Neupane
 - **Campus:** Bhairahawa Multiple Campus
 - **Batch:** 2078
-- **Role:** Full-stack developer
+- **Role:** Frontend developer and UI/UX designer
 
 ---
 
