@@ -13,7 +13,7 @@ It is designed to serve as a comprehensive guide for students who are preparing 
 - **Name:** Arun Neupane
 - **Campus:** Bhairahawa Multiple Campus
 - **Batch:** 2078
-- **Role:** CTO at Sajilo Digital
+- **Role:** Full-stack developer
 
 ---
 
@@ -66,7 +66,7 @@ The primary goal of this repository is to:
 
 - **Company:** Sajilo Digital
 - **Website:** https://sajilodigital.com.np
-- **Position:** Chief Technology Officer (CTO)
+- **Position:** Chief Technology Officer (CTO), until November 2026
 
 ---
 
